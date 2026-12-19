@@ -1,6 +1,6 @@
 # Multi-Account IAM Federation, Secrets Rotation & Compliance Guardrail Rollout
 
-> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md).** It walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
+> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md)** and the **[hands-on walkthrough](docs/WALKTHROUGH.md).** The guide walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
 
 Tighten permissions and rotate credentials without breaking pipelines: usage-based least-privilege analysis, dual-user rotation and cross-account KMS checks.
 
